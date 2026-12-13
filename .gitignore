@@ -1,0 +1,7 @@
+config.env
+secrets-local/
+*.pem
+*.key
+grokbot/routine_prompt.md
+supabase/.temp/
+.env

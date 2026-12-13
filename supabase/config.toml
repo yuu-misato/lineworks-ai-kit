@@ -1,0 +1,6 @@
+# supabase link 後に CLI が作る config.toml に、この2ブロックを足してください（setup.sh は --no-verify-jwt を付けて deploy します）
+[functions.lineworks-callback]
+verify_jwt = false
+
+[functions.lineworks-send]
+verify_jwt = false
